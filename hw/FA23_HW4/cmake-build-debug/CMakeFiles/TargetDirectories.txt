@@ -1,0 +1,3 @@
+D:/test/cmake-build-debug/CMakeFiles/FA23_HW4.dir
+D:/test/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/test/cmake-build-debug/CMakeFiles/rebuild_cache.dir
